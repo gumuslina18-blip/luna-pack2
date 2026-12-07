@@ -2,9 +2,33 @@
   "files": [
     {
       "folder": "mods",
+      "name": "AmbientSounds_FABRIC_v6.3.11_mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/fM515JnW/versions/skzzVNCx/AmbientSounds_FABRIC_v6.3.11_mc1.20.1.jar",
+      "sha1": "0a1875ca8c166263bd0ed601cae6a1ec5d95a633"
+    },
+    {
+      "folder": "mods",
+      "name": "Bookshelf-Fabric-1.20.1-20.2.15.jar",
+      "url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/A4nZEDyK/Bookshelf-Fabric-1.20.1-20.2.15.jar",
+      "sha1": "d41d4d6dd7e41c238c5120831ee35d5cd8673235"
+    },
+    {
+      "folder": "mods",
+      "name": "CreativeCore_FABRIC_v2.12.42_mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/6RGWec5b/CreativeCore_FABRIC_v2.12.42_mc1.20.1.jar",
+      "sha1": "bb8c420d826ee7334fc470c4f73cc2d48a1cb358"
+    },
+    {
+      "folder": "mods",
       "name": "CustomWindowTitle-Fabric-1.20+v1.2.0.jar",
       "url": "https://cdn.modrinth.com/data/RGH5gtzF/versions/ueiehBDu/CustomWindowTitle-Fabric-1.20%2Bv1.2.0.jar",
       "sha1": "180625c304e4d660a08c4c97e5ca24b50622f282"
+    },
+    {
+      "folder": "mods",
+      "name": "EnchantmentDescriptions-Fabric-1.20.1-17.1.21.jar",
+      "url": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/YWWrhjUf/EnchantmentDescriptions-Fabric-1.20.1-17.1.21.jar",
+      "sha1": "562fc22dceb6bc6937fe32a5cb352f56978230da"
     },
     {
       "folder": "mods",
@@ -14,9 +38,69 @@
     },
     {
       "folder": "mods",
+      "name": "ItemPhysicLite_FABRIC_v1.6.13_mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/OuyCgP8t/versions/ZoEtecc4/ItemPhysicLite_FABRIC_v1.6.13_mc1.20.1.jar",
+      "sha1": "cb4e9ad15d6402ccdd3bd2ac130eaff218f1b44b"
+    },
+    {
+      "folder": "mods",
+      "name": "PresenceFootsteps-1.10.1+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/rcTfTZr3/versions/k0t6DSmw/PresenceFootsteps-1.10.1%2B1.20.1.jar",
+      "sha1": "8f88195dea52509564fabc3dfac966b09290d905"
+    },
+    {
+      "folder": "mods",
       "name": "Xaeros_Minimap_FP24.2.0_Fabric_1.20.jar",
       "url": "https://cdn.modrinth.com/data/JkSi2Fzx/versions/GWbYzvo3/Xaeros_Minimap_FP24.2.0_Fabric_1.20.jar",
       "sha1": "633e8e6103f70534ca6811d63c4da698aa1b1562"
+    },
+    {
+      "folder": "mods",
+      "name": "appleskin-fabric-mc1.20.1-2.5.2.jar",
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/N5XeV21r/appleskin-fabric-mc1.20.1-2.5.2.jar",
+      "sha1": "f859bb13130788ae2dc2e76a9c80c89e4bbbef5f"
+    },
+    {
+      "folder": "mods",
+      "name": "chat_heads-0.15.7-fabric-1.20.jar",
+      "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/nZ2Esof8/chat_heads-0.15.7-fabric-1.20.jar",
+      "sha1": "f35f3a2258f69be0a49d098c790869419b3ac2ce"
+    },
+    {
+      "folder": "mods",
+      "name": "cloth-config-11.1.136-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/2xQdCMyG/cloth-config-11.1.136-fabric.jar",
+      "sha1": "d5fe84a0cc9ed5c7290a76ba570e1f8716afecab"
+    },
+    {
+      "folder": "mods",
+      "name": "eating-animation-1.20+1.9.61.jar",
+      "url": "https://cdn.modrinth.com/data/rUgZvGzi/versions/AqXSvu6M/eating-animation-1.20%2B1.9.61.jar",
+      "sha1": "d5a8909b0b864eb1a7a2d62368932d264eb60317"
+    },
+    {
+      "folder": "mods",
+      "name": "effective-2.3.2-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/pcPXJeZi/versions/vwgKoecR/effective-2.3.2-1.20.1.jar",
+      "sha1": "2fef4f6cc068eaeef6111f579653b30fe70a52e4"
+    },
+    {
+      "folder": "mods",
+      "name": "emotecraft-for-MC1.20.1-2.2.7-b.build.50-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/NFPdxMt9/emotecraft-for-MC1.20.1-2.2.7-b.build.50-fabric.jar",
+      "sha1": "222c93e8a63a6b486f223714a5b20b2e0f206954"
+    },
+    {
+      "folder": "mods",
+      "name": "entity_model_features-3.3.15-1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/eixNcXWc/entity_model_features-3.3.15-1.20.1-fabric.jar",
+      "sha1": "0533d429e4ac447903e636f20835843b0caadbfa"
+    },
+    {
+      "folder": "mods",
+      "name": "entity_texture_features-7.2.8-1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/Iv3z9nkZ/entity_texture_features-7.2.8-1.20.1-fabric.jar",
+      "sha1": "83449793856bfd3dd4f656418c046af51fcea2b5"
     },
     {
       "folder": "mods",
@@ -38,15 +122,33 @@
     },
     {
       "folder": "mods",
+      "name": "fallingleaves-1.15.6+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/WhbRG4iK/versions/flPXaySR/fallingleaves-1.15.6%2B1.20.1.jar",
+      "sha1": "9950aaea2a33b1cfc972e881c533384e3bb0a0fb"
+    },
+    {
+      "folder": "mods",
       "name": "ferritecore-6.0.1-fabric.jar",
       "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/unerR5MN/ferritecore-6.0.1-fabric.jar",
       "sha1": "8fa3b84fc5860dbc30fdf8cced02af68dffcf3fa"
     },
     {
       "folder": "mods",
+      "name": "firstperson-fabric-2.7.3-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/H5XMjpHi/versions/vSfLd8fO/firstperson-fabric-2.7.3-mc1.20.1.jar",
+      "sha1": "f685dbdf86c0356ed3e10a84d4e20bcac02de6d2"
+    },
+    {
+      "folder": "mods",
       "name": "iris-1.7.6+mc1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/s5eFLITc/iris-1.7.6%2Bmc1.20.1.jar",
       "sha1": "880c0b9ce38bb4997645793407c1801df83f4233"
+    },
+    {
+      "folder": "mods",
+      "name": "lambdynamiclights-4.4.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/AQfTnYyJ/lambdynamiclights-4.4.0%2B1.20.1.jar",
+      "sha1": "eb50a56760e7b8ccbee5479cf31b55375434ae76"
     },
     {
       "folder": "mods",
@@ -62,15 +164,57 @@
     },
     {
       "folder": "mods",
+      "name": "morechathistory-1.3.0.jar",
+      "url": "https://cdn.modrinth.com/data/8qkXwOnk/versions/PLfxrDkh/morechathistory-1.3.0.jar",
+      "sha1": "346cce5cb5d89e676d8ed0dca05522369063b3c3"
+    },
+    {
+      "folder": "mods",
+      "name": "particlerain-4.0.4+1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/GVRnWu1k/particlerain-4.0.4%2B1.20.1-fabric.jar",
+      "sha1": "12d70495b4ac899e162bcc89c44c80c81a5c36d2"
+    },
+    {
+      "folder": "mods",
+      "name": "shulkerboxtooltip-fabric-4.0.4+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/gVxjsEiQ/shulkerboxtooltip-fabric-4.0.4%2B1.20.1.jar",
+      "sha1": "40b822aeed9de6aec3c872af9be2ba17b3867482"
+    },
+    {
+      "folder": "mods",
+      "name": "skinlayers3d-fabric-1.11.4-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/JzJIXHNT/skinlayers3d-fabric-1.11.4-mc1.20.1.jar",
+      "sha1": "e49ee3cebde95b398ed00de1dd8cd0815a7c152e"
+    },
+    {
+      "folder": "mods",
       "name": "sodium-fabric-0.5.13+mc1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/AANobbMI/versions/OihdIimA/sodium-fabric-0.5.13%2Bmc1.20.1.jar",
       "sha1": "bcdbf37d9494e405cba210d7a80ed58e756297b5"
     },
     {
       "folder": "mods",
+      "name": "sound-physics-remastered-fabric-1.20.1-1.5.1.jar",
+      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/sCsWXt85/sound-physics-remastered-fabric-1.20.1-1.5.1.jar",
+      "sha1": "b06a2eb31bcfe3d98463d1323e4787ac2b378bff"
+    },
+    {
+      "folder": "mods",
+      "name": "visuality-0.7.1+1.20.jar",
+      "url": "https://cdn.modrinth.com/data/rI0hvYcd/versions/uhvQD6Ny/visuality-0.7.1%2B1.20.jar",
+      "sha1": "a4a5fc1edae49126432fc903dd6fdbb88b7251ed"
+    },
+    {
+      "folder": "mods",
       "name": "voicechat-fabric-1.20.1-2.6.23.jar",
       "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/kcxEA8fX/voicechat-fabric-1.20.1-2.6.23.jar",
       "sha1": "bd3b02e3cab6e7315d5fde346531da318ffec089"
+    },
+    {
+      "folder": "mods",
+      "name": "wakes-0.4.0+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/dlNu0RQY/versions/hUOdfRBT/wakes-0.4.0%2B1.20.1.jar",
+      "sha1": "c7683a2cfe6e874d01c68da9a596e31615f29536"
     },
     {
       "folder": "mods",
@@ -86,9 +230,51 @@
     },
     {
       "folder": "resourcepacks",
+      "name": "Better-Leaves-9.6.zip",
+      "url": "https://cdn.modrinth.com/data/uvpymuxq/versions/w4ReEpuG/Better-Leaves-9.6.zip",
+      "sha1": "fa3a961b82a9f15a4e80b1f7f021bc121649f073"
+    },
+    {
+      "folder": "resourcepacks",
+      "name": "ChicknTurtle3DTools-1.3.zip",
+      "url": "https://cdn.modrinth.com/data/8ZVNGHGD/versions/NPUUPwG3/chicknturtles-3d-tools-v1.3.zip",
+      "sha1": "723eeac65ec044232121f4ab6e68039eeeca4f57"
+    },
+    {
+      "folder": "resourcepacks",
+      "name": "EnhancedAudio-r7.zip",
+      "url": "https://cdn.modrinth.com/data/UinPYBF7/versions/6qVu8iKs/Enhanced%20Audio%20r7.zip",
+      "sha1": "2cd4bd529641bde061c2d2d4c44de3228fd6d767"
+    },
+    {
+      "folder": "resourcepacks",
+      "name": "FreshAnimations_v1.11.2_1.20+.zip",
+      "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/HC1XRKGD/FreshAnimations_v1.11.2_1.20%2B.zip",
+      "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96"
+    },
+    {
+      "folder": "resourcepacks",
+      "name": "FreshMoves-3.1.zip",
+      "url": "https://cdn.modrinth.com/data/slufHzC2/versions/lHNQh6Gv/-1.21.2%20Fresh%20Moves%20v3.1%20%28No%20Animated%20Eyes%29.zip",
+      "sha1": "2cb70d79e64504d0d6641271c067df9b1e495ab8"
+    },
+    {
+      "folder": "resourcepacks",
+      "name": "ImmersiveInterfaces-0.8.3.zip",
+      "url": "https://cdn.modrinth.com/data/3sV1gvyJ/versions/O3yjKBEp/%C2%A76Immersive%C2%A78_%C2%A76Interfaces%C2%A78.zip",
+      "sha1": "81336f9d8f08e05003010f6bbe54572ba9d7f5e0"
+    },
+    {
+      "folder": "resourcepacks",
       "name": "LunaBranding.zip",
       "url": "https://raw.githubusercontent.com/gumuslina18-blip/luna-pack2/main/LunaBranding.zip",
       "sha1": "8b750381e97f5d2921261b36c3b34609bc1afe0a"
+    },
+    {
+      "folder": "resourcepacks",
+      "name": "Trabens3DArmor-1.0.1.zip",
+      "url": "https://cdn.modrinth.com/data/unF1UIT0/versions/jk02WXxI/Traben%27s%203D%20Armor%20-%201.0.1.zip",
+      "sha1": "d1cb315618725768083cb2322f501ff919b8f213"
     },
     {
       "folder": "shaderpacks",
@@ -101,6 +287,72 @@
   "announcements": [
     {
       "tag": "OYUN",
+      "title": "3 boyutlu aletler ve zırhlar",
+      "date": "7 Aralık 2026",
+      "content": "Elindeki aletler ve üstüne giydiğin zırh artık 3 boyutlu. İstemezsen oyunda Kaynak Paketleri ekranından kapatabilirsin."
+    },
+    {
+      "tag": "OYUN",
+      "title": "Daha canlı bir atmosfer",
+      "date": "7 Aralık 2026",
+      "content": "Gerçekçi yağmur ve kar, şelale köpüğü ve ateş böcekleri, elde tutulan meşalenin aydınlatması ve gür yapraklar eklendi."
+    },
+    {
+      "tag": "OYUN",
+      "title": "Daha gerçekçi sesler",
+      "date": "7 Aralık 2026",
+      "content": "Adım sesleri zemine göre değişiyor, oyun sesleri yenilendi. Adım seslerini Modlar sayfasından, ses paketini oyunda Kaynak Paketleri ekranından kapatabilirsin."
+    },
+    {
+      "tag": "OYUN",
+      "title": "Yatık eşyalar ve kendi bedenin",
+      "date": "7 Aralık 2026",
+      "content": "Yere düşen eşyalar artık yerde yatıyor; aşağı bakınca kendi vücudunu görüyorsun. Modlar sayfasından kapatabilirsin."
+    },
+    {
+      "tag": "OYUN",
+      "title": "Yeni görsel efektler",
+      "date": "7 Aralık 2026",
+      "content": "Vuruş ve doğa parçacıkları, yeme-içme animasyonu ve suda dalga izleri eklendi. Modlar sayfasından kapatabilirsin."
+    },
+    {
+      "tag": "OYUN",
+      "title": "Gerçekçi sesler ve yeni sohbet",
+      "date": "7 Aralık 2026",
+      "content": "Mağaralarda yankı, duvar arkasından boğuk ses, sohbette oyuncu yüzü ve daha uzun sohbet geçmişi eklendi. Modlar sayfasından kapatabilirsin."
+    },
+    {
+      "tag": "OYUN",
+      "title": "Yeni envanter görünümü",
+      "date": "7 Aralık 2026",
+      "content": "Envanter, sandık ve hotbar deri çanta temasına geçiyor. Beğenmezsen Paketler sayfasından ImmersiveInterfaces paketini kapatabilirsin."
+    },
+    {
+      "tag": "OYUN",
+      "title": "Daha açıklayıcı eşya bilgileri",
+      "date": "7 Aralık 2026",
+      "content": "Yiyeceklerin doyuruculuğu, shulker kutularının içeriği ve büyülerin ne yaptığı artık eşyanın üstüne gelince görünüyor. Modlar sayfasından kapatabilirsin."
+    },
+    {
+      "tag": "OYUN",
+      "title": "Dans, 3D skin, ortam sesleri ve yaratık animasyonları",
+      "date": "7 Aralık 2026",
+      "content": "Dans ve el hareketleri (J tuşu), kabarık skin katmanları, ortam sesleri, düşen yapraklar ve canlı yaratık animasyonları eklendi. İstemediğini Modlar sayfasından kapatabilirsin."
+    },
+    {
+      "tag": "OYUN",
+      "title": "Karakter animasyonları",
+      "date": "7 Aralık 2026",
+      "content": "Karakterler artık daha canlı yürüyor, koşuyor ve yüzüyor. Görmek için oyunda F5 tuşuna bas. İstemezsen Modlar sayfasından kapatabilirsin."
+    },
+    {
+      "tag": "BAŞLATICI",
+      "title": "Başlatıcı 3.0",
+      "date": "7 Aralık 2026",
+      "content": "Kurulum sihirbazı, kendini güncelleme, skin sayfası, flamalı krallık sayfası, savaş ilanı bildirimi, İngilizce dil seçeneği, açık tema ve oynama süresi grafiği eklendi. Eski başlatıcıyı kullanıyorsan yetkiliden yeni kurulum dosyasını iste."
+    },
+    {
+      "tag": "OYUN",
       "title": "Yeni modlar ve ana menü",
       "date": "7 Aralık 2026",
       "content": "Daha akıcı oyun için performans modları, küçük harita (radarsız Fair-Play sürümü), C tuşuyla yakınlaştırma ve shader desteği eklendi. Shader kapalı gelir; Ayarlar > Video Ayarları > Shader Paketleri'nden açılır."
@@ -109,7 +361,7 @@
       "tag": "KRALLIK",
       "title": "Görevler, roller ve savaş izleme",
       "date": "7 Aralık 2026",
-      "content": "Sunucunun bir sonraki yeniden başlatılmasıyla açılır: haftalık krallık görevleri (/krallik gorev) klan kasasına para kazandırır, lider rol dağıtabilir (/krallik rol), savaşlar seyirci olarak izlenebilir (/krallik izle) ve kazanan krallık için zafer töreni yapılır. Savaştan çıkan iki krallık 12 saat yeni savaşa giremez."
+      "content": "Artık açık: haftalık krallık görevleri (/krallik gorev) klan kasasına para kazandırır, lider rol dağıtabilir (/krallik rol), savaşlar seyirci olarak izlenebilir (/krallik izle) ve kazanan krallık için zafer töreni yapılır. Savaştan çıkan iki krallık 12 saat yeni savaşa giremez."
     },
     {
       "tag": "SAVAŞ",
