@@ -1,0 +1,133 @@
+{
+  "files": [
+    {
+      "folder": "mods",
+      "name": "CustomWindowTitle-Fabric-1.20+v1.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/RGH5gtzF/versions/ueiehBDu/CustomWindowTitle-Fabric-1.20%2Bv1.2.0.jar",
+      "sha1": "180625c304e4d660a08c4c97e5ca24b50622f282"
+    },
+    {
+      "folder": "mods",
+      "name": "ImmediatelyFast-Fabric-1.5.5+1.20.4.jar",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/iwYUrQJO/ImmediatelyFast-Fabric-1.5.5%2B1.20.4.jar",
+      "sha1": "9f0110b60dc752ca093f2fc10a72d221b6dc8ac3"
+    },
+    {
+      "folder": "mods",
+      "name": "Xaeros_Minimap_FP24.2.0_Fabric_1.20.jar",
+      "url": "https://cdn.modrinth.com/data/JkSi2Fzx/versions/GWbYzvo3/Xaeros_Minimap_FP24.2.0_Fabric_1.20.jar",
+      "sha1": "633e8e6103f70534ca6811d63c4da698aa1b1562"
+    },
+    {
+      "folder": "mods",
+      "name": "entityculling-fabric-1.12.2-mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/rYDYcz8z/entityculling-fabric-1.12.2-mc1.20.1.jar",
+      "sha1": "6c8f57ac4666f8fca5ee332ef7ca7a6e530ff7f0"
+    },
+    {
+      "folder": "mods",
+      "name": "fabric-api-0.92.12+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/rvI2dfzR/fabric-api-0.92.12%2B1.20.1.jar",
+      "sha1": "3e9cdd3e2f827ca9a259df9eb8e31949437b6bd4"
+    },
+    {
+      "folder": "mods",
+      "name": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+      "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b"
+    },
+    {
+      "folder": "mods",
+      "name": "ferritecore-6.0.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/unerR5MN/ferritecore-6.0.1-fabric.jar",
+      "sha1": "8fa3b84fc5860dbc30fdf8cced02af68dffcf3fa"
+    },
+    {
+      "folder": "mods",
+      "name": "iris-1.7.6+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/s5eFLITc/iris-1.7.6%2Bmc1.20.1.jar",
+      "sha1": "880c0b9ce38bb4997645793407c1801df83f4233"
+    },
+    {
+      "folder": "mods",
+      "name": "lithium-fabric-mc1.20.1-0.11.4.jar",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/iEcXOkz4/lithium-fabric-mc1.20.1-0.11.4.jar",
+      "sha1": "048227ed60a3005cf9fa55880dfe0cf20b0ba680"
+    },
+    {
+      "folder": "mods",
+      "name": "modmenu-7.2.2.jar",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/lEkperf6/modmenu-7.2.2.jar",
+      "sha1": "099c68feeb74887cbbbd8ce9a27c6123804a2c5a"
+    },
+    {
+      "folder": "mods",
+      "name": "sodium-fabric-0.5.13+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/OihdIimA/sodium-fabric-0.5.13%2Bmc1.20.1.jar",
+      "sha1": "bcdbf37d9494e405cba210d7a80ed58e756297b5"
+    },
+    {
+      "folder": "mods",
+      "name": "voicechat-fabric-1.20.1-2.6.23.jar",
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/kcxEA8fX/voicechat-fabric-1.20.1-2.6.23.jar",
+      "sha1": "bd3b02e3cab6e7315d5fde346531da318ffec089"
+    },
+    {
+      "folder": "mods",
+      "name": "yet_another_config_lib_v3-3.6.6+1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/dvS5DjUA/yet_another_config_lib_v3-3.6.6%2B1.20.1-fabric.jar",
+      "sha1": "dc5ac6c6c4d1e48e8e520b9a41b41e704e82cf55"
+    },
+    {
+      "folder": "mods",
+      "name": "zoomify-2.15.2+1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/PEJt9yRp/zoomify-2.15.2%2B1.20.1.jar",
+      "sha1": "38037defa483b7ee92a979313faf10f27d129174"
+    },
+    {
+      "folder": "resourcepacks",
+      "name": "LunaBranding.zip",
+      "url": "https://raw.githubusercontent.com/gumuslina18-blip/luna-pack2/main/LunaBranding.zip",
+      "sha1": "8b750381e97f5d2921261b36c3b34609bc1afe0a"
+    },
+    {
+      "folder": "shaderpacks",
+      "name": "ComplementaryReimagined_r5.10.1.zip",
+      "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+      "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807"
+    }
+  ],
+  "remove": [],
+  "announcements": [
+    {
+      "tag": "OYUN",
+      "title": "Yeni modlar ve ana menü",
+      "date": "7 Aralık 2026",
+      "content": "Daha akıcı oyun için performans modları, küçük harita (radarsız Fair-Play sürümü), C tuşuyla yakınlaştırma ve shader desteği eklendi. Shader kapalı gelir; Ayarlar > Video Ayarları > Shader Paketleri'nden açılır."
+    },
+    {
+      "tag": "KRALLIK",
+      "title": "Görevler, roller ve savaş izleme",
+      "date": "7 Aralık 2026",
+      "content": "Sunucunun bir sonraki yeniden başlatılmasıyla açılır: haftalık krallık görevleri (/krallik gorev) klan kasasına para kazandırır, lider rol dağıtabilir (/krallik rol), savaşlar seyirci olarak izlenebilir (/krallik izle) ve kazanan krallık için zafer töreni yapılır. Savaştan çıkan iki krallık 12 saat yeni savaşa giremez."
+    },
+    {
+      "tag": "SAVAŞ",
+      "title": "Savaş saatleri 20:00 – 22:00",
+      "date": "7 Aralık 2026",
+      "content": "Savaşlar yalnızca bu saatler arasında yapılır, en az 30 dakika önceden ilan edilir ve 20 dakika sürer. Ayrıntılar Rehber sayfasındaki Savaş sekmesinde."
+    },
+    {
+      "tag": "MARKA",
+      "title": "Yeni adımız: Wihyfe Kingdom",
+      "date": "7 Aralık 2026",
+      "content": "Sunucu artık açık dünya krallık ve yağma üzerine. Karakterlerin ve eşyaların olduğu gibi duruyor."
+    },
+    {
+      "tag": "BAŞLATICI",
+      "title": "Başlatıcı yenilendi",
+      "date": "7 Aralık 2026",
+      "content": "Yeni hesap sayfası, kullanıcı adı denetimi, hesaba özel bellek ayarı, açılış sorunlarında hata mesajı ve günlük düğmesi eklendi. Masaüstü HUD kaldırıldı."
+    }
+  ]
+}
