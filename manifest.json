@@ -4,287 +4,391 @@
       "folder": "mods",
       "name": "AmbientSounds_FABRIC_v6.3.11_mc1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/fM515JnW/versions/skzzVNCx/AmbientSounds_FABRIC_v6.3.11_mc1.20.1.jar",
-      "sha1": "0a1875ca8c166263bd0ed601cae6a1ec5d95a633"
+      "sha1": "0a1875ca8c166263bd0ed601cae6a1ec5d95a633",
+      "size": 53436017
     },
     {
       "folder": "mods",
       "name": "Bookshelf-Fabric-1.20.1-20.2.15.jar",
       "url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/A4nZEDyK/Bookshelf-Fabric-1.20.1-20.2.15.jar",
-      "sha1": "d41d4d6dd7e41c238c5120831ee35d5cd8673235"
+      "sha1": "d41d4d6dd7e41c238c5120831ee35d5cd8673235",
+      "size": 315041
+    },
+    {
+      "folder": "mods",
+      "name": "CameraOverhaul-v2.1.2-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/m0oRwcZx/versions/ULeTXsvh/CameraOverhaul-v2.1.2-fabric%2Bmc%5B1.20-1.20.5%5D.jar",
+      "sha1": "295b1df66ab3f2dd61a6bd5c45d33939abb22297",
+      "size": 140053
     },
     {
       "folder": "mods",
       "name": "CreativeCore_FABRIC_v2.12.42_mc1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/6RGWec5b/CreativeCore_FABRIC_v2.12.42_mc1.20.1.jar",
-      "sha1": "bb8c420d826ee7334fc470c4f73cc2d48a1cb358"
+      "sha1": "bb8c420d826ee7334fc470c4f73cc2d48a1cb358",
+      "size": 1207558
     },
     {
       "folder": "mods",
       "name": "CustomWindowTitle-Fabric-1.20+v1.2.0.jar",
       "url": "https://cdn.modrinth.com/data/RGH5gtzF/versions/ueiehBDu/CustomWindowTitle-Fabric-1.20%2Bv1.2.0.jar",
-      "sha1": "180625c304e4d660a08c4c97e5ca24b50622f282"
+      "sha1": "180625c304e4d660a08c4c97e5ca24b50622f282",
+      "size": 15478
     },
     {
       "folder": "mods",
       "name": "EnchantmentDescriptions-Fabric-1.20.1-17.1.21.jar",
       "url": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/YWWrhjUf/EnchantmentDescriptions-Fabric-1.20.1-17.1.21.jar",
-      "sha1": "562fc22dceb6bc6937fe32a5cb352f56978230da"
+      "sha1": "562fc22dceb6bc6937fe32a5cb352f56978230da",
+      "size": 60972
     },
     {
       "folder": "mods",
       "name": "ImmediatelyFast-Fabric-1.5.5+1.20.4.jar",
       "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/iwYUrQJO/ImmediatelyFast-Fabric-1.5.5%2B1.20.4.jar",
-      "sha1": "9f0110b60dc752ca093f2fc10a72d221b6dc8ac3"
+      "sha1": "9f0110b60dc752ca093f2fc10a72d221b6dc8ac3",
+      "size": 348818
     },
     {
       "folder": "mods",
       "name": "ItemPhysicLite_FABRIC_v1.6.13_mc1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/OuyCgP8t/versions/ZoEtecc4/ItemPhysicLite_FABRIC_v1.6.13_mc1.20.1.jar",
-      "sha1": "cb4e9ad15d6402ccdd3bd2ac130eaff218f1b44b"
+      "sha1": "cb4e9ad15d6402ccdd3bd2ac130eaff218f1b44b",
+      "size": 23941
     },
     {
       "folder": "mods",
       "name": "PresenceFootsteps-1.10.1+1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/rcTfTZr3/versions/k0t6DSmw/PresenceFootsteps-1.10.1%2B1.20.1.jar",
-      "sha1": "8f88195dea52509564fabc3dfac966b09290d905"
+      "sha1": "8f88195dea52509564fabc3dfac966b09290d905",
+      "size": 5664952
     },
     {
       "folder": "mods",
       "name": "Xaeros_Minimap_FP24.2.0_Fabric_1.20.jar",
       "url": "https://cdn.modrinth.com/data/JkSi2Fzx/versions/GWbYzvo3/Xaeros_Minimap_FP24.2.0_Fabric_1.20.jar",
-      "sha1": "633e8e6103f70534ca6811d63c4da698aa1b1562"
+      "sha1": "633e8e6103f70534ca6811d63c4da698aa1b1562",
+      "size": 1500489
     },
     {
       "folder": "mods",
       "name": "appleskin-fabric-mc1.20.1-2.5.2.jar",
       "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/N5XeV21r/appleskin-fabric-mc1.20.1-2.5.2.jar",
-      "sha1": "f859bb13130788ae2dc2e76a9c80c89e4bbbef5f"
+      "sha1": "f859bb13130788ae2dc2e76a9c80c89e4bbbef5f",
+      "size": 1097240
     },
     {
       "folder": "mods",
       "name": "chat_heads-0.15.7-fabric-1.20.jar",
       "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/nZ2Esof8/chat_heads-0.15.7-fabric-1.20.jar",
-      "sha1": "f35f3a2258f69be0a49d098c790869419b3ac2ce"
+      "sha1": "f35f3a2258f69be0a49d098c790869419b3ac2ce",
+      "size": 86846
     },
     {
       "folder": "mods",
       "name": "cloth-config-11.1.136-fabric.jar",
       "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/2xQdCMyG/cloth-config-11.1.136-fabric.jar",
-      "sha1": "d5fe84a0cc9ed5c7290a76ba570e1f8716afecab"
+      "sha1": "d5fe84a0cc9ed5c7290a76ba570e1f8716afecab",
+      "size": 1172214
+    },
+    {
+      "folder": "mods",
+      "name": "customsplashscreen-2.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/BwFQLeCh/versions/olYha9Cw/customsplashscreen-2.1.1.jar",
+      "sha1": "40bf9ab122abd11100c2ac35bc1fb4db1f8afcae",
+      "size": 663667
+    },
+    {
+      "folder": "mods",
+      "name": "cwb-5.0.0+1.20.0.fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/tjtmtBtH/cwb-5.0.0%2B1.20.0.fabric.jar",
+      "sha1": "000e10295ab980ded6124af3d55506c83dd021d2",
+      "size": 90870
     },
     {
       "folder": "mods",
       "name": "eating-animation-1.20+1.9.61.jar",
       "url": "https://cdn.modrinth.com/data/rUgZvGzi/versions/AqXSvu6M/eating-animation-1.20%2B1.9.61.jar",
-      "sha1": "d5a8909b0b864eb1a7a2d62368932d264eb60317"
+      "sha1": "d5a8909b0b864eb1a7a2d62368932d264eb60317",
+      "size": 1218710
     },
     {
       "folder": "mods",
       "name": "effective-2.3.2-1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/pcPXJeZi/versions/vwgKoecR/effective-2.3.2-1.20.1.jar",
-      "sha1": "2fef4f6cc068eaeef6111f579653b30fe70a52e4"
+      "sha1": "2fef4f6cc068eaeef6111f579653b30fe70a52e4",
+      "size": 35483882
     },
     {
       "folder": "mods",
       "name": "emotecraft-for-MC1.20.1-2.2.7-b.build.50-fabric.jar",
       "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/NFPdxMt9/emotecraft-for-MC1.20.1-2.2.7-b.build.50-fabric.jar",
-      "sha1": "222c93e8a63a6b486f223714a5b20b2e0f206954"
+      "sha1": "222c93e8a63a6b486f223714a5b20b2e0f206954",
+      "size": 873611
     },
     {
       "folder": "mods",
       "name": "entity_model_features-3.3.15-1.20.1-fabric.jar",
       "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/eixNcXWc/entity_model_features-3.3.15-1.20.1-fabric.jar",
-      "sha1": "0533d429e4ac447903e636f20835843b0caadbfa"
+      "sha1": "0533d429e4ac447903e636f20835843b0caadbfa",
+      "size": 663136
     },
     {
       "folder": "mods",
       "name": "entity_texture_features-7.2.8-1.20.1-fabric.jar",
       "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/Iv3z9nkZ/entity_texture_features-7.2.8-1.20.1-fabric.jar",
-      "sha1": "83449793856bfd3dd4f656418c046af51fcea2b5"
+      "sha1": "83449793856bfd3dd4f656418c046af51fcea2b5",
+      "size": 819126
     },
     {
       "folder": "mods",
       "name": "entityculling-fabric-1.12.2-mc1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/rYDYcz8z/entityculling-fabric-1.12.2-mc1.20.1.jar",
-      "sha1": "6c8f57ac4666f8fca5ee332ef7ca7a6e530ff7f0"
+      "sha1": "6c8f57ac4666f8fca5ee332ef7ca7a6e530ff7f0",
+      "size": 1531140
     },
     {
       "folder": "mods",
       "name": "fabric-api-0.92.12+1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/rvI2dfzR/fabric-api-0.92.12%2B1.20.1.jar",
-      "sha1": "3e9cdd3e2f827ca9a259df9eb8e31949437b6bd4"
+      "sha1": "3e9cdd3e2f827ca9a259df9eb8e31949437b6bd4",
+      "size": 2137232
     },
     {
       "folder": "mods",
       "name": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
       "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
-      "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b"
+      "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+      "size": 8344584
     },
     {
       "folder": "mods",
       "name": "fallingleaves-1.15.6+1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/WhbRG4iK/versions/flPXaySR/fallingleaves-1.15.6%2B1.20.1.jar",
-      "sha1": "9950aaea2a33b1cfc972e881c533384e3bb0a0fb"
+      "sha1": "9950aaea2a33b1cfc972e881c533384e3bb0a0fb",
+      "size": 156773
     },
     {
       "folder": "mods",
       "name": "ferritecore-6.0.1-fabric.jar",
       "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/unerR5MN/ferritecore-6.0.1-fabric.jar",
-      "sha1": "8fa3b84fc5860dbc30fdf8cced02af68dffcf3fa"
+      "sha1": "8fa3b84fc5860dbc30fdf8cced02af68dffcf3fa",
+      "size": 125197
     },
     {
       "folder": "mods",
       "name": "firstperson-fabric-2.7.3-mc1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/H5XMjpHi/versions/vSfLd8fO/firstperson-fabric-2.7.3-mc1.20.1.jar",
-      "sha1": "f685dbdf86c0356ed3e10a84d4e20bcac02de6d2"
+      "sha1": "f685dbdf86c0356ed3e10a84d4e20bcac02de6d2",
+      "size": 1543580
     },
     {
       "folder": "mods",
       "name": "iris-1.7.6+mc1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/s5eFLITc/iris-1.7.6%2Bmc1.20.1.jar",
-      "sha1": "880c0b9ce38bb4997645793407c1801df83f4233"
+      "sha1": "880c0b9ce38bb4997645793407c1801df83f4233",
+      "size": 2726899
     },
     {
       "folder": "mods",
       "name": "lambdynamiclights-4.4.0+1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/AQfTnYyJ/lambdynamiclights-4.4.0%2B1.20.1.jar",
-      "sha1": "eb50a56760e7b8ccbee5479cf31b55375434ae76"
+      "sha1": "eb50a56760e7b8ccbee5479cf31b55375434ae76",
+      "size": 1114373
     },
     {
       "folder": "mods",
       "name": "lithium-fabric-mc1.20.1-0.11.4.jar",
       "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/iEcXOkz4/lithium-fabric-mc1.20.1-0.11.4.jar",
-      "sha1": "048227ed60a3005cf9fa55880dfe0cf20b0ba680"
+      "sha1": "048227ed60a3005cf9fa55880dfe0cf20b0ba680",
+      "size": 691483
     },
     {
       "folder": "mods",
       "name": "modmenu-7.2.2.jar",
       "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/lEkperf6/modmenu-7.2.2.jar",
-      "sha1": "099c68feeb74887cbbbd8ce9a27c6123804a2c5a"
+      "sha1": "099c68feeb74887cbbbd8ce9a27c6123804a2c5a",
+      "size": 721366
     },
     {
       "folder": "mods",
       "name": "morechathistory-1.3.0.jar",
       "url": "https://cdn.modrinth.com/data/8qkXwOnk/versions/PLfxrDkh/morechathistory-1.3.0.jar",
-      "sha1": "346cce5cb5d89e676d8ed0dca05522369063b3c3"
+      "sha1": "346cce5cb5d89e676d8ed0dca05522369063b3c3",
+      "size": 3546
     },
     {
       "folder": "mods",
       "name": "particlerain-4.0.4+1.20.1-fabric.jar",
       "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/GVRnWu1k/particlerain-4.0.4%2B1.20.1-fabric.jar",
-      "sha1": "12d70495b4ac899e162bcc89c44c80c81a5c36d2"
+      "sha1": "12d70495b4ac899e162bcc89c44c80c81a5c36d2",
+      "size": 630131
     },
     {
       "folder": "mods",
       "name": "shulkerboxtooltip-fabric-4.0.4+1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/gVxjsEiQ/shulkerboxtooltip-fabric-4.0.4%2B1.20.1.jar",
-      "sha1": "40b822aeed9de6aec3c872af9be2ba17b3867482"
+      "sha1": "40b822aeed9de6aec3c872af9be2ba17b3867482",
+      "size": 1215693
     },
     {
       "folder": "mods",
       "name": "skinlayers3d-fabric-1.11.4-mc1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/JzJIXHNT/skinlayers3d-fabric-1.11.4-mc1.20.1.jar",
-      "sha1": "e49ee3cebde95b398ed00de1dd8cd0815a7c152e"
+      "sha1": "e49ee3cebde95b398ed00de1dd8cd0815a7c152e",
+      "size": 1914357
     },
     {
       "folder": "mods",
       "name": "sodium-fabric-0.5.13+mc1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/AANobbMI/versions/OihdIimA/sodium-fabric-0.5.13%2Bmc1.20.1.jar",
-      "sha1": "bcdbf37d9494e405cba210d7a80ed58e756297b5"
+      "sha1": "bcdbf37d9494e405cba210d7a80ed58e756297b5",
+      "size": 971552
     },
     {
       "folder": "mods",
       "name": "sound-physics-remastered-fabric-1.20.1-1.5.1.jar",
       "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/sCsWXt85/sound-physics-remastered-fabric-1.20.1-1.5.1.jar",
-      "sha1": "b06a2eb31bcfe3d98463d1323e4787ac2b378bff"
+      "sha1": "b06a2eb31bcfe3d98463d1323e4787ac2b378bff",
+      "size": 205569
     },
     {
       "folder": "mods",
       "name": "visuality-0.7.1+1.20.jar",
       "url": "https://cdn.modrinth.com/data/rI0hvYcd/versions/uhvQD6Ny/visuality-0.7.1%2B1.20.jar",
-      "sha1": "a4a5fc1edae49126432fc903dd6fdbb88b7251ed"
+      "sha1": "a4a5fc1edae49126432fc903dd6fdbb88b7251ed",
+      "size": 67302
     },
     {
       "folder": "mods",
       "name": "voicechat-fabric-1.20.1-2.6.23.jar",
       "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/kcxEA8fX/voicechat-fabric-1.20.1-2.6.23.jar",
-      "sha1": "bd3b02e3cab6e7315d5fde346531da318ffec089"
+      "sha1": "bd3b02e3cab6e7315d5fde346531da318ffec089",
+      "size": 5283257
     },
     {
       "folder": "mods",
       "name": "wakes-0.4.0+1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/dlNu0RQY/versions/hUOdfRBT/wakes-0.4.0%2B1.20.1.jar",
-      "sha1": "c7683a2cfe6e874d01c68da9a596e31615f29536"
+      "sha1": "c7683a2cfe6e874d01c68da9a596e31615f29536",
+      "size": 355290
+    },
+    {
+      "folder": "mods",
+      "name": "wihyfegiris-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/gumuslina18-blip/luna-pack2/main/wihyfegiris-1.0.0.jar",
+      "sha1": "a264ecc29ad851f75e0b83acfe54a4555553d6ca",
+      "size": 3078
     },
     {
       "folder": "mods",
       "name": "yet_another_config_lib_v3-3.6.6+1.20.1-fabric.jar",
       "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/dvS5DjUA/yet_another_config_lib_v3-3.6.6%2B1.20.1-fabric.jar",
-      "sha1": "dc5ac6c6c4d1e48e8e520b9a41b41e704e82cf55"
+      "sha1": "dc5ac6c6c4d1e48e8e520b9a41b41e704e82cf55",
+      "size": 1294234
     },
     {
       "folder": "mods",
       "name": "zoomify-2.15.2+1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/PEJt9yRp/zoomify-2.15.2%2B1.20.1.jar",
-      "sha1": "38037defa483b7ee92a979313faf10f27d129174"
+      "sha1": "38037defa483b7ee92a979313faf10f27d129174",
+      "size": 871089
     },
     {
       "folder": "resourcepacks",
       "name": "Better-Leaves-9.6.zip",
       "url": "https://cdn.modrinth.com/data/uvpymuxq/versions/w4ReEpuG/Better-Leaves-9.6.zip",
-      "sha1": "fa3a961b82a9f15a4e80b1f7f021bc121649f073"
+      "sha1": "fa3a961b82a9f15a4e80b1f7f021bc121649f073",
+      "size": 1977146
     },
     {
       "folder": "resourcepacks",
       "name": "ChicknTurtle3DTools-1.3.zip",
       "url": "https://cdn.modrinth.com/data/8ZVNGHGD/versions/NPUUPwG3/chicknturtles-3d-tools-v1.3.zip",
-      "sha1": "723eeac65ec044232121f4ab6e68039eeeca4f57"
+      "sha1": "723eeac65ec044232121f4ab6e68039eeeca4f57",
+      "size": 137281
     },
     {
       "folder": "resourcepacks",
       "name": "EnhancedAudio-r7.zip",
       "url": "https://cdn.modrinth.com/data/UinPYBF7/versions/6qVu8iKs/Enhanced%20Audio%20r7.zip",
-      "sha1": "2cd4bd529641bde061c2d2d4c44de3228fd6d767"
+      "sha1": "2cd4bd529641bde061c2d2d4c44de3228fd6d767",
+      "size": 18977120
     },
     {
       "folder": "resourcepacks",
       "name": "FreshAnimations_v1.11.2_1.20+.zip",
       "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/HC1XRKGD/FreshAnimations_v1.11.2_1.20%2B.zip",
-      "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96"
+      "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
+      "size": 742790
     },
     {
       "folder": "resourcepacks",
       "name": "FreshMoves-3.1.zip",
       "url": "https://cdn.modrinth.com/data/slufHzC2/versions/lHNQh6Gv/-1.21.2%20Fresh%20Moves%20v3.1%20%28No%20Animated%20Eyes%29.zip",
-      "sha1": "2cb70d79e64504d0d6641271c067df9b1e495ab8"
+      "sha1": "2cb70d79e64504d0d6641271c067df9b1e495ab8",
+      "size": 251791
     },
     {
       "folder": "resourcepacks",
       "name": "ImmersiveInterfaces-0.8.3.zip",
       "url": "https://cdn.modrinth.com/data/3sV1gvyJ/versions/O3yjKBEp/%C2%A76Immersive%C2%A78_%C2%A76Interfaces%C2%A78.zip",
-      "sha1": "81336f9d8f08e05003010f6bbe54572ba9d7f5e0"
+      "sha1": "81336f9d8f08e05003010f6bbe54572ba9d7f5e0",
+      "size": 1184294
     },
     {
       "folder": "resourcepacks",
       "name": "LunaBranding.zip",
       "url": "https://raw.githubusercontent.com/gumuslina18-blip/luna-pack2/main/LunaBranding.zip",
-      "sha1": "8b750381e97f5d2921261b36c3b34609bc1afe0a"
+      "sha1": "0ac1e61b30b1f23337905bef1fb69c46a622192e",
+      "size": 6789229
     },
     {
       "folder": "resourcepacks",
       "name": "Trabens3DArmor-1.0.1.zip",
       "url": "https://cdn.modrinth.com/data/unF1UIT0/versions/jk02WXxI/Traben%27s%203D%20Armor%20-%201.0.1.zip",
-      "sha1": "d1cb315618725768083cb2322f501ff919b8f213"
+      "sha1": "d1cb315618725768083cb2322f501ff919b8f213",
+      "size": 57862
     },
     {
       "folder": "shaderpacks",
       "name": "ComplementaryReimagined_r5.10.1.zip",
       "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
-      "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807"
+      "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807",
+      "size": 567666
     }
   ],
-  "remove": [],
+  "remove": [
+    {
+      "folder": "mods",
+      "name": "emogg-1.0.1+1.20-1.20.1.jar"
+    }
+  ],
   "announcements": [
+    {
+      "tag": "SUNUCU",
+      "title": "Savaş arenası, arkadaşlar ve güvenli takas",
+      "date": "8 Aralık 2026",
+      "content": "/arena ile herkese açık savaş arenasına atla, /duel ile 1v1 kapış, /arkadas ile arkadaş ekle, /takas ile güvenle eşya değiştir. Lobide yeni Rehber NPC var."
+    },
+    {
+      "tag": "BAŞLATICI",
+      "title": "Başlatıcı 3.4: profiller, onarım ve etkinlik takvimi",
+      "date": "7 Aralık 2026",
+      "content": "Modlar sayfasında bilgisayarına göre tek tıkla profil seçebilirsin. Sorun giderme sayfasında onarım, hata raporu paketi ve güvenli mod var. Tuş rehberi ve etkinlikler için yeni sayfalar eklendi."
+    },
+    {
+      "tag": "OYUN",
+      "title": "Canlı kamera",
+      "date": "7 Aralık 2026",
+      "content": "Hareket ederken kamera hafifçe yatıyor. Modlar sayfasından kapatabilirsin."
+    },
+    {
+      "tag": "OYUN",
+      "title": "Pencereli tam ekran",
+      "date": "7 Aralık 2026",
+      "content": "Tam ekranda artık Alt+Tab anında geçiyor. Başlatıcı ayarlarında Tam ekran seçili olmalı."
+    },
     {
       "tag": "OYUN",
       "title": "3 boyutlu aletler ve zırhlar",
@@ -381,5 +485,49 @@
       "date": "7 Aralık 2026",
       "content": "Yeni hesap sayfası, kullanıcı adı denetimi, hesaba özel bellek ayarı, açılış sorunlarında hata mesajı ve günlük düğmesi eklendi. Masaüstü HUD kaldırıldı."
     }
-  ]
+  ],
+  "events": [],
+  "changelog": [
+    {
+      "version": "3.4",
+      "date": "Aralık 2026",
+      "items": [
+        "Hesap sistemi: kayıt ol, giriş yap, e-posta ile şifre sıfırlama. Oyunda ayrıca şifre girmen gerekmez.",
+        "Arkadaşlar: ID ile ekleme, özel mesaj, grup sohbeti ve resim gönderme.",
+        "Sesli arama: mikrofon ayarları, susturma ve sağırlaştırma.",
+        "Grup yetkileri ve grup resmi.",
+        "Profil resmi; seçtiğin görünüm oyunda otomatik uygulanır.",
+        "Daha sade menü ve yeni simgeler.",
+        "Mod profilleri: Düşük bilgisayar, Dengeli, Sinematik. Bilgisayarına uygun olan önerilir.",
+        "Modlar sayfasına kategoriler ve arama eklendi.",
+        "İndirme sırasında dosya adı, yüzde ve kalan süre görünür.",
+        "Tek tıkla onarım ve hata raporu paketi.",
+        "Ayarların ve tuşların otomatik yedeklenir.",
+        "Oyun çökerse güvenli modda açabilirsin.",
+        "Tuş rehberi, etkinlik takvimi ve sürüm notları sayfaları.",
+        "Ana sayfada çevrimiçi oyuncular.",
+        "Shader'ı başlatıcıdan açıp kapatabilirsin; ekran görüntülerini silebilirsin."
+      ]
+    },
+    {
+      "version": "3.3",
+      "date": "Aralık 2026",
+      "items": [
+        "Pencereli tam ekran: Alt+Tab daha rahat.",
+        "Canlı kamera.",
+        "Gerçekçi adım sesleri, yağmur, kar, su efektleri ve dinamik ışık.",
+        "3B aletler ve zırhlar."
+      ]
+    },
+    {
+      "version": "3.0",
+      "date": "Aralık 2026",
+      "items": [
+        "Kurulum sihirbazı ve başlatıcının kendini güncellemesi.",
+        "Görünüm ve krallık sayfaları, savaş bildirimi.",
+        "İngilizce dil seçeneği ve açık tema."
+      ]
+    }
+  ],
+  "chat_address": "wihyfe.tail5a1dcb.ts.net:8443"
 }
